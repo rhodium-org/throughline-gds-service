@@ -13,6 +13,23 @@ its points as `gds:UR-0005` or its assessment expectations as `gds:SR-0021`.
 > This is the **Service Standard** (the 14 assessment points), distinct from the
 > GOV.UK **Design System** components (a separate source). Don't conflate them.
 
+## Before you rely on this
+
+**This source is deliberately not ratified.** It is a transcription of a published
+standard, not expert advice. Nobody here has judged whether a clause is right for your work.
+
+You can borrow it as it stands while you explore. Before you rely on it in production,
+make your own copy, have someone qualified check and ratify the items you use, and point
+your project at a tag of that copy. `tl check --deep-strict` (throughline 6.4.0 or later)
+names the items that still need ratifying.
+[Adopting a published source](https://github.com/rhodium-org/throughline/blob/main/ADOPTING_SOURCES.md)
+gives the steps.
+
+- **Checking an item:** find its reference (`attrs.source_ref`, such as `Point 1`) in
+  [Service Standard](https://www.gov.uk/service-manual/service-standard).
+- **Sharing your copy:** the text is Crown copyright, under the Open Government Licence
+  v3.0. Keep the acknowledgement in [NOTICE](NOTICE).
+
 ## Structure
 
 - **Five value-intents** (`INT-0001`…`INT-0005`) as sibling roots, each
